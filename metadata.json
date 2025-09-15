@@ -1,0 +1,24 @@
+{
+  "nes": [
+    {
+      "name": "supermariobros.nes",
+      "title": "Super Mario Bros.",
+      "cover_url": "https://raw.githubusercontent.com/tuusuario/my-retro-roms/main/covers/nes/supermariobros.jpg",
+      "size_kb": 128
+    },
+    {
+      "name": "metroid.nes",
+      "title": "Metroid",
+      "cover_url": "https://raw.githubusercontent.com/tuusuario/my-retro-roms/main/covers/nes/metroid.jpg",
+      "size_kb": 256
+    }
+  ],
+  "ps1": [
+    {
+      "name": "finalfantasyvii.iso",
+      "title": "Final Fantasy VII",
+      "cover_url": "https://raw.githubusercontent.com/tuusuario/my-retro-roms/main/covers/ps1/finalfantasyvii.jpg",
+      "size_kb": 655360
+    }
+  ]
+}
